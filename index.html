@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Water Valley Parque Aquático · Joinville/SC</title>
+  <meta name="description" content="Water Valley Parque Aquático em Joinville/SC: toboáguas, piscinas, área kids, natureza e chalés. O parque mais refrescante do verão.">
+  <meta name="theme-color" content="#0a3d91">
+  <meta property="og:title" content="Water Valley Parque Aquático · Joinville/SC">
+  <meta property="og:description" content="Toboáguas, piscinas, área kids, natureza e chalés. O parque mais refrescante do verão.">
+  <meta property="og:image" content="assets/img/h069.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Enquanto as fotos não estiverem em assets/img, usa as do site original.
+    document.addEventListener('error', function (e) {
+      var el = e.target;
+      if (el.tagName !== 'IMG' || el.dataset.fb) return;
+      var m = (el.getAttribute('src') || '').match(/assets\/img\/(h\d{3})\.jpg/);
+      if (!m) return;
+      var map = {h007:'h007-660x495',h016:'h016-689x517',h028:'h028-1280x960',h030:'h030-812x609',h041:'h041-1-960x720',
+        h062:'h062-960x720-800x600',h020:'h020-960x720-800x600',h035:'h035-960x720-800x600',h051:'h051-960x719-800x599',
+        h075:'h075-960x720-800x600',h073:'h073-960x720-800x600',h063:'h063-960x720-800x600',h032:'h032-960x720-800x600',h070:'h070-960x720-800x600'};
+      el.dataset.fb = '1';
+      el.src = 'https://www.watervalley.com.br/assets/images/' + (map[m[1]] || m[1] + '-960x720') + '.jpg';
+    }, true);
+  </script>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#topo" class="logo" aria-label="Water Valley - início">
+    <span class="logo-drop">💧</span>
+    <span class="logo-text"><b>Water</b><i>Valley</i></span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#atracoes">Atrações</a>
+    <a href="#ingressos">Ingressos</a>
+    <a href="#chales">Chalés</a>
+    <a href="#galeria">Fotos</a>
+    <a href="#visita">Planeje</a>
+    <a href="#contato">Como chegar</a>
+  </nav>
+  <a href="#ingressos" class="btn btn-sun nav-cta">Ingressos</a>
+  <button class="burger" id="burger" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="topo">
+  <div class="hero-slides">
+    <img src="assets/img/h069.jpg" alt="Vista aérea dos toboáguas do Water Valley" class="active">
+    <img src="assets/img/h026.jpg" alt="Toboáguas coloridos">
+    <img src="assets/img/h005.jpg" alt="Piscina com vista para as montanhas">
+    <img src="assets/img/h038.jpg" alt="Complexo de toboáguas">
+    <img src="assets/img/h027.jpg" alt="Toboágua azul de pista dupla">
+  </div>
+  <div class="hero-shade"></div>
+  <div class="bubbles" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <div class="hero-content">
+    <span class="tag">🌴 Joinville · Santa Catarina</span>
+    <h1>O verão mais <span class="splash">refrescante</span> de Joinville</h1>
+    <p>Toboáguas, piscinas, área kids e muita natureza num vale cercado pela Mata Atlântica. Traga a família, a turma e o protetor solar.</p>
+    <div class="hero-btns">
+      <a href="#ingressos" class="btn btn-sun btn-lg">🎟️ Ver ingressos</a>
+      <a href="#atracoes" class="btn btn-ghost btn-lg">Explorar o parque</a>
+    </div>
+  </div>
+
+  <div class="hero-dots" id="heroDots"></div>
+
+  <svg class="wave wave-hero" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,64 C240,120 480,0 720,48 C960,96 1200,16 1440,56 L1440,120 L0,120 Z"></path>
+  </svg>
+</section>
+
+<!-- ============ INFO BAR ============ -->
+<section class="infobar">
+  <div class="info-card"><span class="ic">⏰</span><div><b>9h às 18h</b><small>Horário de funcionamento</small></div></div>
+  <div class="info-card"><span class="ic">👶</span><div><b>Até 4 anos grátis</b><small>Acompanhado dos pais</small></div></div>
+  <div class="info-card"><span class="ic">🧺</span><div><b>Pode levar comida</b><small>Lanches e bebidas liberados</small></div></div>
+  <div class="info-card"><span class="ic">🚗</span><div><b>Estrada Motucas, 2900</b><small>Vila Nova · Joinville</small></div></div>
+</section>
+
+<!-- ============ ATRAÇÕES ============ -->
+<section class="section" id="atracoes">
+  <div class="section-head">
+    <span class="kicker">Atrações</span>
+    <h2>Um dia inteiro de aventura</h2>
+    <p>Escolha seu ritmo: adrenalina nos toboáguas, preguiça na beira da piscina ou um passeio pela trilha até a cachoeira.</p>
+  </div>
+
+  <div class="attractions">
+    <article class="attr big" data-color="coral">
+      <img src="assets/img/h026.jpg" alt="Toboáguas" loading="lazy">
+      <div class="attr-body">
+        <span class="pill">🔥 Radical</span>
+        <h3>Toboáguas</h3>
+        <p>Curvas, quedas e pistas duplas pra apostar corrida com a galera.</p>
+      </div>
+    </article>
+    <article class="attr" data-color="aqua">
+      <img src="assets/img/h031.jpg" alt="Piscinas" loading="lazy">
+      <div class="attr-body">
+        <span class="pill">🏊 Família</span>
+        <h3>Piscinas</h3>
+        <p>Água cristalina e muito espaço pra relaxar ao sol.</p>
+      </div>
+    </article>
+    <article class="attr" data-color="sun">
+      <img src="assets/img/h053.jpg" alt="Área kids" loading="lazy">
+      <div class="attr-body">
+        <span class="pill">🧒 Kids</span>
+        <h3>Área Kids</h3>
+        <p>Piscina rasinha, brinquedos aquáticos e escorregadores pros pequenos.</p>
+      </div>
+    </article>
+    <article class="attr" data-color="leaf">
+      <img src="assets/img/h029.jpg" alt="Natureza e cachoeira" loading="lazy">
+      <div class="attr-body">
+        <span class="pill">🌿 Natureza</span>
+        <h3>Rio & Cachoeira</h3>
+        <p>Um vale verde de verdade, com riacho, pedras e sombra fresquinha.</p>
+      </div>
+    </article>
+    <article class="attr" data-color="coral">
+      <img src="assets/img/h084.jpg" alt="Quiosques e lanchonete" loading="lazy">
+      <div class="attr-body">
+        <span class="pill">🍔 Sabores</span>
+        <h3>Quiosques & Lanches</h3>
+        <p>Mesas, guarda-sóis e lanchonete pra recarregar as energias.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ DESTAQUE ============ -->
+<section class="feature">
+  <img src="assets/img/h038.jpg" alt="" class="feature-bg" loading="lazy">
+  <div class="feature-shade"></div>
+  <div class="feature-content">
+    <span class="kicker light">Por que o Water Valley?</span>
+    <h2>Parque aquático <br>dentro da natureza</h2>
+    <div class="stats">
+      <div><b data-count="9">0</b><span>horas de diversão<br>por dia</span></div>
+      <div><b>100%</b><span>cercado pela<br>Mata Atlântica</span></div>
+      <div><b data-count="14">0</b><span>pessoas por chalé<br>(capacidade máx.)</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INGRESSOS ============ -->
+<section class="section tickets-section" id="ingressos">
+  <div class="section-head">
+    <span class="kicker">Ingressos</span>
+    <h2>Escolha seu dia de diversão</h2>
+    <p>Valores por pessoa, por dia. Pagamento no parque em dinheiro ou cartão.</p>
+  </div>
+
+  <div class="tickets">
+    <div class="ticket">
+      <div class="ticket-top aqua"><span>🌤️</span><h3>Dia de semana</h3><small>Segunda a sexta</small></div>
+      <div class="ticket-body">
+        <div class="price"><sup>R$</sup>50<sub>/dia</sub></div>
+        <p>Adultos (a partir de 10 anos)</p>
+        <ul><li>Acesso a todas as atrações</li><li>Parque mais tranquilo</li><li>Pode levar lanche</li></ul>
+      </div>
+    </div>
+
+    <div class="ticket featured">
+      <div class="ribbon">Mais procurado</div>
+      <div class="ticket-top coral"><span>☀️</span><h3>Fim de semana</h3><small>Sábados, domingos e feriados</small></div>
+      <div class="ticket-body">
+        <div class="price"><sup>R$</sup>60<sub>/dia</sub></div>
+        <p>Adultos (a partir de 10 anos)</p>
+        <ul><li>Acesso a todas as atrações</li><li>Aquele clima de festa</li><li>Pode levar lanche</li></ul>
+      </div>
+    </div>
+
+    <div class="ticket">
+      <div class="ticket-top sun"><span>🧒</span><h3>Criança</h3><small>Todos os dias</small></div>
+      <div class="ticket-body">
+        <div class="price"><sup>R$</sup>30<sub>/dia</sub></div>
+        <p>Crianças de 5 a 10 anos</p>
+        <ul><li>Área kids e piscinas</li><li>Até 4 anos: <b>grátis</b>*</li><li>Aniversariante criança: <b>grátis</b>*</li></ul>
+      </div>
+    </div>
+  </div>
+
+  <p class="fine">* Crianças até 4 anos e a criança aniversariante (com documento) não pagam, quando acompanhadas pelos pais. O PIX pode ficar indisponível em alguns momentos por instabilidade da internet na região — leve dinheiro ou cartão.</p>
+
+  <div class="groups">
+    <div>
+      <h3>🎉 Grupos, aniversários e empresas</h3>
+      <p>Valores especiais para excursões, festas de aniversário, confraternizações de empresas e grupos de amigos e família.</p>
+    </div>
+    <a href="tel:+554734395717" class="btn btn-blue">Pedir orçamento</a>
+  </div>
+</section>
+
+<!-- ============ CHALÉS ============ -->
+<section class="section chalets" id="chales">
+  <div class="chalet-media">
+    <img src="assets/img/h041.jpg" alt="Chalé no Water Valley" class="cm1" loading="lazy">
+    <img src="assets/img/h032.jpg" alt="Chalé cercado de verde" class="cm2" loading="lazy">
+    <div class="chalet-badge">🌙 Durma no parque</div>
+  </div>
+  <div class="chalet-info">
+    <span class="kicker">Hospedagem</span>
+    <h2>Chalés junto à natureza</h2>
+    <p class="lead">Acorde com o barulho do rio e seja o primeiro a pular na piscina. Ideal para famílias e turmas de amigos.</p>
+    <div class="chalet-grid">
+      <div><span>👨‍👩‍👧‍👦</span><b>Capacidade</b><small>Mínimo 6 a 8 pessoas, até 14 pessoas</small></div>
+      <div><span>🕕</span><b>Estadia</b><small>Das 18h de um dia até as 17h do dia seguinte</small></div>
+      <div><span>🚙</span><b>Estacionamento</b><small>Seu carro fica dentro do parque</small></div>
+      <div><span>📝</span><b>Reserva</b><small>Com sinal, transferência ou 50% pago no parque</small></div>
+    </div>
+    <div class="chalet-prices">
+      <div><b>R$ 100</b><small>adulto (+10 anos)</small></div>
+      <div><b>R$ 50</b><small>criança (+5 anos)</small></div>
+      <div><b>Grátis</b><small>até 4 anos*</small></div>
+    </div>
+    <a href="tel:+554734395717" class="btn btn-coral btn-lg">Reservar chalé</a>
+    <p class="fine left">* Com comprovante de idade. Valor da diária por pessoa.</p>
+  </div>
+</section>
+
+<!-- ============ GALERIA ============ -->
+<section class="section gallery-section" id="galeria">
+  <div class="section-head">
+    <span class="kicker">Galeria</span>
+    <h2>Momentos Water Valley</h2>
+  </div>
+  <div class="filters" id="filters">
+    <button class="active" data-f="all">Todas</button>
+    <button data-f="tobo">Toboáguas</button>
+    <button data-f="pisc">Piscinas</button>
+    <button data-f="kids">Kids</button>
+    <button data-f="nat">Natureza</button>
+    <button data-f="est">Estrutura</button>
+  </div>
+  <div class="gallery" id="gallery"></div>
+  <div class="center"><button class="btn btn-blue" id="moreBtn">Ver mais fotos</button></div>
+</section>
+
+<!-- ============ VÍDEO ============ -->
+<section class="video-section">
+  <div class="video-text">
+    <span class="kicker light">Vídeos</span>
+    <h2>Veja o parque em ação</h2>
+    <p>Gravou um vídeo divertido no parque? Publique no YouTube e mande o link pra gente — os melhores aparecem aqui!</p>
+    <a href="https://www.youtube.com/channel/UCQ2HAdEuLAqv5ZAp8kaQHIQ/" target="_blank" rel="noopener" class="btn btn-sun">▶ Canal no YouTube</a>
+  </div>
+  <div class="video-frame" id="videoFrame">
+    <button class="video-poster" id="videoPoster" aria-label="Assistir vídeo">
+      <img src="https://img.youtube.com/vi/xhfZHmCmUSs/hqdefault.jpg" alt="Vídeo do Water Valley" loading="lazy">
+      <span class="play">▶</span>
+    </button>
+  </div>
+</section>
+
+<!-- ============ PLANEJE ============ -->
+<section class="section" id="visita">
+  <div class="section-head">
+    <span class="kicker">Planeje sua visita</span>
+    <h2>O que levar (e o que deixar em casa)</h2>
+  </div>
+  <div class="rules">
+    <div class="rule ok">
+      <h3>✅ Pode trazer</h3>
+      <ul>
+        <li><span>🥪</span>Comidas e lanches</li>
+        <li><span>🥤</span>Bebidas</li>
+        <li><span>👙</span>Roupa de banho</li>
+        <li><span>🧴</span>Protetor solar e toalha</li>
+      </ul>
+    </div>
+    <div class="rule no">
+      <h3>🚫 Não é permitido</h3>
+      <ul>
+        <li><span>🍾</span>Objetos de vidro</li>
+        <li><span>💨</span>Narguilé</li>
+        <li><span>🔊</span>Aparelhos de som</li>
+        <li><span>🐶</span>Animais</li>
+      </ul>
+    </div>
+    <div class="rule pay">
+      <h3>💳 Pagamento</h3>
+      <ul>
+        <li><span>💵</span>Dinheiro</li>
+        <li><span>💳</span>Cartão</li>
+        <li><span>📶</span>PIX pode oscilar por causa da internet da região</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTATO ============ -->
+<section class="contact" id="contato">
+  <svg class="wave wave-top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,56 C240,0 480,120 720,72 C960,24 1200,104 1440,64 L1440,0 L0,0 Z"></path>
+  </svg>
+  <div class="contact-inner">
+    <div class="contact-info">
+      <span class="kicker light">Como chegar</span>
+      <h2>Te esperamos no vale!</h2>
+      <ul class="contact-list">
+        <li><span>📍</span><div><b>Endereço</b>Estrada Motucas, 2900 · Vila Nova · Joinville/SC</div></li>
+        <li><span>📞</span><div><b>Telefone / Reservas</b><a href="tel:+554734395717">(47) 3439-5717</a></div></li>
+        <li><span>✉️</span><div><b>E-mail</b><a href="mailto:parquewatervalley@gmail.com">parquewatervalley@gmail.com</a></div></li>
+        <li><span>⏰</span><div><b>Horário</b>Das 9h às 18h</div></li>
+      </ul>
+      <div class="hero-btns">
+        <a href="https://maps.app.goo.gl/TrYzfCDnRCpporKv9" target="_blank" rel="noopener" class="btn btn-sun">🧭 Traçar rota</a>
+        <a href="tel:+554734395717" class="btn btn-ghost">Ligar agora</a>
+      </div>
+    </div>
+    <div class="map">
+      <iframe title="Mapa Water Valley" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Estrada%20Motucas%2C%202900%2C%20Vila%20Nova%2C%20Joinville%20SC&z=14&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <a href="#topo" class="logo"><span class="logo-drop">💧</span><span class="logo-text"><b>Water</b><i>Valley</i></span></a>
+    <p>Parque Aquático · Joinville/SC</p>
+    <div class="socials">
+      <a href="https://www.instagram.com/parquewatervalley/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.8a5 5 0 100 10 5 5 0 000-10zm0 8.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zm5.2-9.6a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z"/></svg>
+      </a>
+      <a href="https://www.facebook.com/Parque-Aqu%C3%A1tico-Water-Valley-136793369760451" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/></svg>
+      </a>
+      <a href="https://www.youtube.com/channel/UCQ2HAdEuLAqv5ZAp8kaQHIQ/" target="_blank" rel="noopener" aria-label="YouTube">
+        <svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 00-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 001 7.2 31 31 0 00.5 12a31 31 0 00.5 4.8 3 3 0 002.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 002.1-2.1 31 31 0 00.5-4.8 31 31 0 00-.5-4.8zM9.7 15V9l5.8 3-5.8 3z"/></svg>
+      </a>
+    </div>
+    <small class="concept">Proposta de redesign (conceito) — não é o site oficial do parque.</small>
+  </div>
+</footer>
+
+<!-- Botão flutuante -->
+<a href="tel:+554734395717" class="fab" aria-label="Ligar para o parque">📞</a>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-close" id="lbClose" aria-label="Fechar">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Anterior">‹</button>
+  <img id="lbImg" alt="">
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Próxima">›</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

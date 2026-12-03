@@ -1,0 +1,43 @@
+name: Baixar fotos do site original
+
+# Baixa as fotos do site atual (watervalley.com.br) para assets/img
+# e faz commit no repositório. Roda sozinho quando scripts/images.txt muda,
+# ou manualmente pela aba Actions > "Baixar fotos do site original" > Run workflow.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/images.txt
+      - .github/workflows/baixar-fotos.yml
+
+permissions:
+  contents: write
+
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Baixar imagens
+        run: |
+          mkdir -p assets/img
+          while read -r nome url; do
+            [ -z "$nome" ] && continue
+            if [ ! -s "assets/img/$nome" ]; then
+              echo "Baixando $nome"
+              curl -fsSL --retry 3 -o "assets/img/$nome" "$url" || echo "Falhou: $url"
+            fi
+          done < scripts/images.txt
+          ls -la assets/img | head -80
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add assets/img
+          git diff --cached --quiet && echo "Nada novo" && exit 0
+          git commit -m "Fotos do site original baixadas automaticamente"
+          git push
