@@ -55,3 +55,4 @@ h033.jpg https://www.watervalley.com.br/assets/images/h033-960x720.jpg
 h041.jpg https://www.watervalley.com.br/assets/images/h041-1-960x720.jpg
 h032.jpg https://www.watervalley.com.br/assets/images/h032-960x720-800x600.jpg
 h070.jpg https://www.watervalley.com.br/assets/images/h070-960x720-800x600.jpg
+logo.jpg https://www.watervalley.com.br/assets/images/logo-wv-400-136x95.jpg
